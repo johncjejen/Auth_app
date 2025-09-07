@@ -1,0 +1,40 @@
+# Rails Backend
+auth_app/log/*
+auth_app/tmp/*
+auth_app/.env
+auth_app/config/master.key
+auth_app/config/credentials.yml.enc
+auth_app/storage/*
+auth_app/public/assets/*
+auth_app/node_modules/*
+auth_app/.bundle
+auth_app/vendor/bundle
+
+# React Frontend
+auth_app_frontend/node_modules/*
+auth_app_frontend/build/*
+auth_app_frontend/.env
+auth_app_frontend/.env.local
+auth_app_frontend/.env.development.local
+auth_app_frontend/.env.test.local
+auth_app_frontend/.env.production.local
+auth_app_frontend/npm-debug.log*
+auth_app_frontend/yarn-debug.log*
+auth_app_frontend/yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Remove existing git repositories from copied folders
+auth_app/.git
+auth_app_frontend/.git
